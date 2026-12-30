@@ -179,13 +179,13 @@ section{padding-block:clamp(88px,13vw,180px)}
 .define dd{margin:0;color:var(--ink-soft);max-width:34em;text-wrap:pretty}
 
 /* services */
-/* services: an arcade of three arches, one per service. Scrolling walks the camera into each arch in turn. */
+/* services: an arcade of four arches, one per service. Scrolling walks the camera into each arch in turn. */
 .services{padding:0;background:var(--paper)}
-.arcade-track{position:relative;height:430svh}
+.arcade-track{position:relative;height:540svh}
 .arcade-track.compact{height:100svh!important}
 .arcade-track.compact .panels{display:none}
 .arcade{position:sticky;top:0;height:100svh;overflow:hidden}
-.facade{position:absolute;left:0;top:0;width:1200px;height:760px;transform-origin:0 0;will-change:transform}
+.facade{position:absolute;left:0;top:0;width:1530px;height:760px;transform-origin:0 0;will-change:transform}
 .facade .view{position:absolute;top:180px;width:300px;height:520px;border-radius:150px 150px 0 0;overflow:hidden;background:var(--plaster);cursor:pointer;
   box-shadow:inset 22px 18px 36px rgba(0,0,0,.28)}
 .facade .view > *{position:absolute;inset:0;width:100%;height:100%;transform:scale(var(--depth,1.12));transition:filter .7s var(--ease),opacity .7s var(--ease)}
@@ -197,13 +197,13 @@ section{padding-block:clamp(88px,13vw,180px)}
 .facade .name{transition:opacity .5s var(--ease)}
 .facade .name.hush{opacity:0}
 .arcade{touch-action:pan-y}
-.facade .wall{position:absolute;left:-2400px;top:-1600px;width:6000px;height:4000px;pointer-events:none}
+.facade .wall{position:absolute;left:-2400px;top:-1600px;width:6330px;height:4000px;pointer-events:none}
 .facade .wall .stone{fill:var(--paper)}
 .facade .wall .trim{fill:none;stroke:var(--line);stroke-width:1.5}
 .facade .wall .ledge{fill:var(--plaster)}
 .facade .name{position:absolute;top:722px;width:300px;text-align:center;font:500 13px/1 var(--f-label);letter-spacing:.3em;text-transform:uppercase;color:var(--ink-soft);pointer-events:none}
-.v1{left:120px}.v2{left:450px}.v3{left:780px}
-.n1{left:120px}.n2{left:450px}.n3{left:780px}
+.v1{left:120px}.v2{left:450px}.v3{left:780px}.v4{left:1110px}
+.n1{left:120px}.n2{left:450px}.n3{left:780px}.n4{left:1110px}
 
 .arcade-intro{position:absolute;left:0;right:0;top:calc(var(--nav-h) + 3vh);transition:opacity .6s var(--ease),transform .6s var(--ease)}
 .arcade-intro .wrap{display:grid;gap:14px}
@@ -226,7 +226,7 @@ section{padding-block:clamp(88px,13vw,180px)}
 .arch-nav button{background:none;border:0;padding:6px 0;color:var(--ink-soft);font:500 .66rem/1 var(--f-label);letter-spacing:.24em;text-transform:uppercase;cursor:pointer;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
 .arch-nav button[aria-current="true"]{color:var(--ink);border-color:var(--ink)}
 @media (max-width:760px){
-  .arcade-track{height:400svh}
+  .arcade-track{height:500svh}
   .panels{left:var(--gutter);right:var(--gutter);top:auto;bottom:64px;width:auto;height:auto;min-height:220px;padding:0;background:none;opacity:1}
   .panels .panel{left:0;right:0;top:auto;bottom:0;transform:translateY(24px)}
   .panels .panel.on{transform:none}
@@ -234,7 +234,8 @@ section{padding-block:clamp(88px,13vw,180px)}
   .panel h3{font-size:1.9rem}
   .panel p{font-size:.95rem}
   .panel ul{display:none}
-  .arch-nav{bottom:18px;gap:16px}
+  .arch-nav{bottom:18px;gap:14px;flex-wrap:nowrap;right:var(--gutter)}
+  .arch-nav button{font-size:.6rem;letter-spacing:.16em}
 }
 
 
@@ -417,17 +418,18 @@ footer button{background:none;border:0;color:inherit;font:inherit;letter-spacing
           <div class="view v1" data-arch="0"><img src="assets/svc-portfolio.webp" alt="" loading="lazy"></div>
           <div class="view v2" data-arch="1"><img src="assets/svc-business.webp" alt="" loading="lazy"></div>
           <div class="view v3" data-arch="2"><img src="assets/svc-identity.webp" alt="" loading="lazy"></div>
-          <svg class="wall" viewBox="-2400 -1600 6000 4000" aria-hidden="true">
-            <path class="stone" fill-rule="evenodd" d="M-2400 -1600H3600V2400H-2400Z M120 700V330A150 150 0 0 1 420 330V700Z M450 700V330A150 150 0 0 1 750 330V700Z M780 700V330A150 150 0 0 1 1080 330V700Z"/>
-            <path class="trim" d="M96 700V330A174 174 0 0 1 444 330V700 M426 700V330A174 174 0 0 1 774 330V700 M756 700V330A174 174 0 0 1 1104 330V700"/>
-            <path class="ledge" d="M100 322h24v12h-24z M416 322h38v12h-38z M746 322h38v12h-38z M1076 322h24v12h-24z"/>
-            <path class="trim" d="M40 112H1160 M40 124H1160 M-2400 700H3600"/>
+          <div class="view v4" data-arch="3"><img src="assets/svc-companies.webp" alt="" loading="lazy"></div>
+          <svg class="wall" viewBox="-2400 -1600 6330 4000" aria-hidden="true">
+            <path class="stone" fill-rule="evenodd" d="M-2400 -1600H3930V2400H-2400Z M120 700V330A150 150 0 0 1 420 330V700Z M450 700V330A150 150 0 0 1 750 330V700Z M780 700V330A150 150 0 0 1 1080 330V700Z M1110 700V330A150 150 0 0 1 1410 330V700Z"/>
+            <path class="trim" d="M96 700V330A174 174 0 0 1 444 330V700 M426 700V330A174 174 0 0 1 774 330V700 M756 700V330A174 174 0 0 1 1104 330V700 M1086 700V330A174 174 0 0 1 1434 330V700"/>
+            <path class="ledge" d="M100 322h24v12h-24z M416 322h38v12h-38z M746 322h38v12h-38z M1076 322h38v12h-38z M1406 322h24v12h-24z"/>
+            <path class="trim" d="M40 112H1490 M40 124H1490 M-2400 700H3930"/>
           </svg>
-          <span class="name n1">Portfolios</span><span class="name n2">Businesses</span><span class="name n3">Identities</span>
+          <span class="name n1">Portfolios</span><span class="name n2">Businesses</span><span class="name n3">Identities</span><span class="name n4">Companies</span>
         </div>
         <div class="arcade-intro"><div class="wrap">
           <span class="label">Services</span>
-          <h2 class="display">Three ways to work together.</h2>
+          <h2 class="display">Four ways to work together.</h2>
           <p>Scroll, swipe or use the arrow keys to step through each arch.</p>
         </div></div>
         <div class="panels" aria-live="polite">
@@ -440,9 +442,12 @@ footer button{background:none;border:0;color:inherit;font:inherit;letter-spacing
           <div class="panel" data-panel="2"><span class="count">iii.</span><h3>Brand identity</h3>
             <p>A wordmark, palette and type system built to hold together from a business card to a homepage, with a short guide so it stays consistent.</p>
             <ul><li>Wordmark</li><li>Colour &amp; typography</li><li>Brand guidelines</li></ul></div>
+          <div class="panel" data-panel="3"><span class="count">iv.</span><h3>Company websites</h3>
+            <p>For established companies with more to say and more people saying it. A site with the structure to hold every team, service and market, built so it stays clear as the company grows.</p>
+            <ul><li>Information architecture</li><li>Multi-page design</li><li>Content your team can update</li><li>Launch &amp; ongoing support</li></ul></div>
         </div>
         <nav class="arch-nav" aria-label="Services">
-          <button type="button" data-go="0">Portfolios</button><button type="button" data-go="1">Businesses</button><button type="button" data-go="2">Identities</button>
+          <button type="button" data-go="0">Portfolios</button><button type="button" data-go="1">Businesses</button><button type="button" data-go="2">Identities</button><button type="button" data-go="3">Companies</button>
         </nav>
       </div>
     </div>
@@ -530,7 +535,7 @@ footer button{background:none;border:0;color:inherit;font:inherit;letter-spacing
           <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
         </div>
         <div class="field"><label for="f-kind">I'm looking for</label>
-          <select id="f-kind" name="kind"><option>A personal portfolio site</option><option>A small-business website</option><option>A brand identity</option><option>Not sure yet</option></select></div>
+          <select id="f-kind" name="kind"><option>A personal portfolio site</option><option>A small-business website</option><option>A brand identity</option><option>A company website</option><option>Not sure yet</option></select></div>
         <div class="field"><label for="f-msg">About you and the project</label><textarea id="f-msg" name="message" required></textarea></div>
         <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn" type="submit">Send enquiry <span class="arr" aria-hidden="true">→</span></button>
@@ -602,13 +607,13 @@ footer button{background:none;border:0;color:inherit;font:inherit;letter-spacing
   if(!track)return;
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const views=[...facade.querySelectorAll('.view')], names=[...facade.querySelectorAll('.name')], panels=[...stage.querySelectorAll('.panel')], navs=[...stage.querySelectorAll('[data-go]')];
-  const ARCH={x:[270,600,930],y:440,w:300,h:520};
-  const KEYS=[[0,'o'],[.08,'o'],[.22,0],[.34,0],[.46,1],[.58,1],[.70,2],[.84,2],[.97,'o'],[1,'o']];
-  const HOLD=[.28,.52,.77];
+  const ARCH={x:[270,600,930,1260],y:440,w:300,h:520};
+  const KEYS=[[0,'o'],[.06,'o'],[.17,0],[.26,0],[.35,1],[.44,1],[.53,2],[.62,2],[.71,3],[.82,3],[.96,'o'],[1,'o']];
+  const HOLD=[.215,.395,.575,.765];
   let vw=1,vh=1,phone=false,p=0,tp=0,running=false,drawn=-1;
   const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
   function state(k){
-    if(k==='o'){const s=Math.min(vw*(phone?.96:.86)/1200,vh*(phone?.42:.6)/760);return{cx:600,cy:440,s,ax:.5,ay:phone?.56:.6}}
+    if(k==='o'){const s=Math.min(vw*(phone?.96:.86)/1530,vh*(phone?.42:.6)/760);return{cx:765,cy:440,s,ax:.5,ay:phone?.56:.6}}
     if(phone)return{cx:ARCH.x[k],cy:ARCH.y,s:Math.min(vh*.5/ARCH.h,vw*.84/ARCH.w),ax:.5,ay:.36};
     const room=vw-Math.min(520,vw*.42); // the right-hand column belongs to the text
     return{cx:ARCH.x[k],cy:ARCH.y+20,s:Math.min(vh*.74/ARCH.h,room*.5/ARCH.w),ax:room*.5/vw,ay:.5};
@@ -628,7 +633,7 @@ footer button{background:none;border:0;color:inherit;font:inherit;letter-spacing
     facade.style.setProperty('--depth',(1.14-.14*zf).toFixed(4)); // the pictures sit deeper than the wall, so they move less
     stage.classList.toggle('zoomed',zf>.08);
     stage.classList.toggle('deep',zf>.5);
-    let active=-1; HOLD.forEach((h,i)=>{if(Math.abs(p-h)<.11)active=i});
+    let active=-1; HOLD.forEach((h,i)=>{if(Math.abs(p-h)<.08)active=i});
     const near=nearest(p);
     views.forEach((v,i)=>v.classList.toggle('hush',zf>.3&&i!==near));
     names.forEach((n,i)=>n.classList.toggle('hush',zf>.3&&i!==near));
@@ -667,8 +672,8 @@ footer button{background:none;border:0;color:inherit;font:inherit;letter-spacing
     if(compact)return;
     const now=performance.now(); if(now<lock)return; lock=now+750;
     const q=progress(); let i;
-    if(q<HOLD[0]-.11)i=dir>0?0:-1; else if(q>HOLD[2]+.11)i=dir<0?2:-1; else i=nearest(q)+dir;
-    if(i>=0&&i<3)goTo(i);
+    if(q<HOLD[0]-.08)i=dir>0?0:-1; else if(q>HOLD[3]+.08)i=dir<0?3:-1; else i=nearest(q)+dir;
+    if(i>=0&&i<4)goTo(i);
   }
   stage.addEventListener('wheel',e=>{
     if(Math.abs(e.deltaX)<=Math.abs(e.deltaY)*1.2)return;
